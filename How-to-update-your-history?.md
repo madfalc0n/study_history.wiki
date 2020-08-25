@@ -1,5 +1,3 @@
-# How to update your history?
-
 ## 0. Git 계정 생성 및 환경 설정
 
 1. Github 계정 생성하기

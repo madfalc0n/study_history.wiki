@@ -68,6 +68,7 @@
    ```
 
 
-## 4. 병합완료 후 임시로 생성된 branch 삭제하기
+## 4. 병합완료 후 임시로 생성된 branch와 원격에 설치된 remote branch 삭제하기
 
 1. `git branch -d {ID_날짜}`
+2. `git remote prune origin`

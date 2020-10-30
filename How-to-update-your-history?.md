@@ -72,3 +72,17 @@
 
 1. `git branch -d {ID_날짜}`
 2. `git remote prune origin`
+
+
+
+## 5. 다른 사용자 PR 리뷰 및 approve 허가 해주기
+
+study history는 다른 사용자로부터의 최종 review(approve)를 받아야 merge 가능합니다.
+
+아래의 절차대로 review 후 approve 해줍니다.
+
+![image-20201030214217258.png](https://github.com/madfalc0n/study_history/blob/master/images/README/image-20201030214217258.png?raw=true)
+
+승인 완료 후 merge 가능
+
+![image-20201030214331996.png](https://github.com/madfalc0n/study_history/blob/master/images/README/image-20201030214331996.png?raw=true)
